@@ -1,0 +1,18 @@
+.section { padding: var(--sp-16) 0; background: var(--c-navy-800); color: #fff; scroll-margin-top: var(--header-h); }
+.wrap { display: grid; gap: var(--sp-8); align-items: center; }
+.title { font-size: var(--fs-h2); font-weight: 800; }
+.text { margin-top: var(--sp-4); color: #cdd9e0; max-width: 46ch; }
+.link { margin-top: var(--sp-6); }
+
+.checklist { margin: 0; border: 1px solid rgba(255,255,255,.18); border-radius: var(--radius); padding: var(--sp-6); background: rgba(255,255,255,.04); scroll-margin-top: var(--header-h); }
+.checklist legend { padding: 0 var(--sp-2); font: 700 var(--fs-sm) var(--font-head); letter-spacing: .12em; text-transform: uppercase; color: var(--c-amber-500); }
+.checklist ul { display: grid; gap: var(--sp-3); }
+.checklist li { display: flex; align-items: center; gap: var(--sp-3); }
+.checklist input { width: 22px; height: 22px; accent-color: var(--c-amber-500); cursor: pointer; }
+.checklist label { cursor: pointer; font-weight: 500; }
+.progress { margin-top: var(--sp-4); font-size: var(--fs-sm); color: #9fb6c4; }
+
+@media (min-width: 900px) {
+  .section { padding: var(--sp-24) 0; }
+  .wrap { grid-template-columns: 1fr 1fr; gap: var(--sp-16); }
+}

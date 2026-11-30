@@ -1,0 +1,13 @@
+.hero { color: #fff; background: linear-gradient(160deg, var(--c-navy-900), var(--c-navy-700)); padding: var(--sp-12) 0; }
+.inner { display: grid; gap: var(--sp-8); align-items: center; }
+.eyebrow { color: var(--c-amber-500); font: 700 var(--fs-sm) var(--font-head); letter-spacing: .14em; text-transform: uppercase; margin-bottom: var(--sp-4); }
+.title { font-size: var(--fs-h1); font-weight: 800; letter-spacing: -0.02em; }
+.text { margin-top: var(--sp-6); font-size: var(--fs-lg); color: #cdd9e0; max-width: 56ch; }
+.actions { display: flex; flex-direction: column; gap: var(--sp-3); margin-top: var(--sp-8); }
+.art { width: 100%; height: auto; border-radius: var(--radius); }
+
+@media (min-width: 600px) { .actions { flex-direction: row; } }
+@media (min-width: 1024px) {
+  .hero { padding: var(--sp-24) 0; }
+  .inner { grid-template-columns: 1.1fr 1fr; gap: var(--sp-16); }
+}

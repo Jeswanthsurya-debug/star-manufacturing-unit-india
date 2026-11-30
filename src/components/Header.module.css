@@ -1,0 +1,24 @@
+.header { position: sticky; top: 0; z-index: 50; background: var(--c-navy-800); color: #fff; }
+.bar { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; }
+.brand img { height: 40px; width: auto; }
+
+.toggle { background: none; border: 0; color: inherit; width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer; }
+.burger, .burger::before, .burger::after { content: ''; display: block; width: 22px; height: 2px; background: #fff; border-radius: 2px; }
+.burger { position: relative; }
+.burger::before { position: absolute; top: -7px; }
+.burger::after { position: absolute; top: 7px; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.nav { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; background: var(--c-navy-900); padding: var(--sp-4) 1.25rem var(--sp-6); }
+.navOpen { display: block; }
+.list { display: flex; flex-direction: column; }
+.list a { display: block; padding: var(--sp-3) 0; text-decoration: none; font-weight: 500; }
+.list a:hover { color: var(--c-amber-500); }
+
+@media (min-width: 768px) {
+  .toggle { display: none; }
+  .nav { display: block; position: static; background: none; padding: 0; }
+  .list { flex-direction: row; gap: var(--sp-8); }
+  .list a { padding: 0; }
+}

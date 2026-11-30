@@ -1,0 +1,32 @@
+/* Design tokens. Palette: navy #142E40, amber #E8A23B, off-white #F7F8F5, slate #486271 */
+:root {
+  --c-navy-900: #0e2230;
+  --c-navy-800: #142E40;
+  --c-navy-700: #1d4259;
+  --c-amber-500: #E8A23B;
+  --c-amber-600: #c98622;
+  --c-ink: #14212b;
+  --c-muted: #486271;
+  --c-line: #dfe4e0;
+  --c-surface: #ffffff;
+  --c-bg: #F7F8F5;
+  --c-focus: #E8A23B;
+
+  --font-head: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --fs-sm: 0.8125rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-h2: clamp(1.625rem, 1.2rem + 1.6vw, 2.25rem);
+  --fs-h1: clamp(2rem, 1.4rem + 2.6vw, 3rem);
+
+  --sp-1: 0.25rem; --sp-2: 0.5rem; --sp-3: 0.75rem; --sp-4: 1rem;
+  --sp-6: 1.5rem; --sp-8: 2rem; --sp-12: 3rem; --sp-16: 4rem; --sp-24: 6rem;
+
+  --radius: 12px;
+  --radius-btn: 8px;
+  --shadow: 0 10px 30px rgba(14, 34, 48, 0.1);
+  --container: 1200px;
+  --header-h: 68px;
+}

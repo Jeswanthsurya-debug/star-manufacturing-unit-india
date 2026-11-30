@@ -1,0 +1,5 @@
+.footer { background: var(--c-navy-900); color: #9fb6c4; padding: var(--sp-8) 0; }
+.inner { display: grid; gap: var(--sp-2); }
+.brand { color: #fff; font: 800 1.05rem var(--font-head); }
+.tag { color: var(--c-amber-500); font-size: var(--fs-sm); }
+@media (min-width: 768px) { .inner { grid-template-columns: 1fr auto; align-items: center; } }

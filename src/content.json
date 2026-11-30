@@ -1,0 +1,30 @@
+{
+  "site": { "name": "Star Manufacturing", "fullName": "Star Manufacturing Unit India", "tagline": "Industrial solutions" },
+  "nav": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Capabilities", "href": "#capabilities" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Precision. Quality. On time.",
+    "title": "Manufacturing built to the finest tolerance.",
+    "text": "From first sample to repeat production, Star Manufacturing Unit India delivers dependable fabrication and assembly support.",
+    "primaryCta": { "label": "Explore capabilities", "href": "#capabilities" },
+    "secondaryCta": { "label": "Start an enquiry", "href": "#contact" }
+  },
+  "capabilities": {
+    "title": "What we do",
+    "items": [
+      { "number": "01", "title": "Precision fabrication", "text": "Accurate cutting, forming and machining to your drawings." },
+      { "number": "02", "title": "Assembly support", "text": "Sub-assembly and finishing so parts arrive ready to install." },
+      { "number": "03", "title": "Quality planning", "text": "Inspection plans agreed up front, so quality is built in." }
+    ]
+  },
+  "contact": {
+    "title": "Plan your consultation",
+    "text": "Have these ready and we can scope your project faster.",
+    "linkLabel": "View enquiry checklist",
+    "checklistTitle": "Enquiry checklist",
+    "checklist": ["Component drawings", "Target quantity", "Delivery window"]
+  }
+}
